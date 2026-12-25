@@ -15,23 +15,23 @@
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",
     "tailwindcss": "^4.3.5",
-    "vue": "^3.5.47",
-    "vue-router": "^5.7.0"
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.6"
   },
   "devDependencies": {
     "@tsconfig/node24": "^24.0.6",
     "@types/node": "^26.6.12",
-    "@vitejs/plugin-vue": "^6.1.1",
+    "@vitejs/plugin-vue": "^6.1.2",
     "@vue/tsconfig": "^0.9.1",
     "jiti": "^2.7.0",
     "npm-run-all2": "^9.1.0",
-    "oxfmt": "^0.82.0",
-    "oxlint": "~1.97.0",
+    "oxfmt": "^0.83.0",
+    "oxlint": "~1.98.0",
     "typescript": "~6.0.3",
-    "vite": "^8.4.3",
+    "vite": "^8.4.5",
     "vite-plugin-vue-devtools": "^8.2.1",
-    "vue-tsc": "^3.4.1",
-    "wrangler": "^4.173.1"
+    "vue-tsc": "^3.4.4",
+    "wrangler": "^4.176.0"
   },
   "engines": {
     "node": "^22.18.0 || >=24.12.0"
